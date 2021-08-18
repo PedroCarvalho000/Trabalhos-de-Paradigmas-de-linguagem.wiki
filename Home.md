@@ -1,5 +1,5 @@
 # Aplicação do Paradigma funcional na linguagem JavaScrypt
-
+<div align="center">
 <p style="text-align: justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Anjana Vakil, professora de inglês, linguista computacional e desenvolvedora de software, apresenta em sua palestra dada durante a JSUnconf 2016 uma introdução ao uso e aprendizado do paradigma de programação funcional na linguagem JavaScrypt. Durante a palestra é explicado o que é programação funcional , como e porque utiliza-la e porque ela é interessante para a linguagem JavaScrypt, são mostrados também diversos conceitos e cuidados que se aplicam ao uso do paradigma. Mesmo a apresentadora tendo relativamente pouco tempo de experiência com os tópicos discutidos ela conseguiu trazer exemplos simples e explicar os conceitos de maneira extremamente clara fazendo com que muitos dos ouvintes ficassem interessados.</p>
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A programação funcional é descrita de diversas maneiras por Anjana. Podemos vê-la como sendo um paradigma onde funções reinam, um estilo de organização de código e de se encarar projetos, uma maneira de se encarar um problema ou tarefa, e talvez a mais importante, como sendo uma tendência. Ser descrita como tendência é um algo importante pois mostra a relevância atual dela para o aprendizado na área de ciência da computação. Nas décadas de 80 e 90 a programação funcional era vista como esotérica, mas atualmente ela já está sendo utilizada de maneira bem mais disseminada e já possui diversas ferramentas, linguagens e bibliotecas que dão suporte a ela.</p>
@@ -16,4 +16,4 @@
 
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vê-se que o paradigma funcional declarativo é capaz de construir programas sem efeitos colaterais e de mais fácil manutenção, controle, leitura e teste utilizando composição de funções que devem ser puras para que não aconteça o compartilhamento de estados e para que se garanta que os dados não são mutáveis. Muitos de nossos problemas diários poderiam ser resolvidos utilizando o modelo funcional. Por suas características ele traz capacidades, como processamento paralelo, que outros modelos não possuem. Por este motivos é inegável a importância e a utilidade de se aprender a se pensar de maneira funcional.</p>
 
-
+</div>
