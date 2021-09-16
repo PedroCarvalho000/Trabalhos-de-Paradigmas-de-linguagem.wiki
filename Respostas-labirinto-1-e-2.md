@@ -18,7 +18,8 @@ public static void inicializarMatriz() {
             tabuleiro[TAMANHO - 1][i] = '-';
         
         }
-}```
+}
+```
 1. Altere o valor da constante que representa o tamanho do tabuleiro. Relate o que houve com o tabuleiro mostrado pelo programa e explique como a alteração dessa constante afetou o resto do programa.
 
 ## Atividade 02
