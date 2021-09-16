@@ -2,7 +2,7 @@
 ## Atividade 01
 1) Implemente o programa Labirinto, de acordo com a versão mostrada, só para apresentar o tabuleiro vazio. Tente não copiar o código mostrado, mas fazer sem olhar o material da aula. Relate o que você fez de diferente em termos de implementação ou se a sua implementação ficou igual à mostrada na aula.
 
-__Resposta: Eu inicializei a matriz inteira com espaços vazios antes de desenhar o tabuleiro utilizando um loop for com a função "Arrays.fill". O desenho do tabuleiro foi praticamente igual, mudando apenas uma linha no final onde eu corrijo o canto inferior esquerdo do tabuleiro.__
+__Resposta: Eu inicializei a matriz inteira com espaços vazios antes de desenhar o tabuleiro utilizando um loop for com a função "Arrays.fill". O desenho do tabuleiro foi praticamente igual, mudando apenas uma linha no final onde eu corrijo o canto inferior esquerdo do tabuleiro. Também não utilizei constantes globais para os símbolos usados para desenhar o tabuleiro__
 ```java
 public static void inicializarMatriz() {
     
@@ -22,7 +22,9 @@ public static void inicializarMatriz() {
      tabuleiro[TAMANHO - 1][0] = '-';
 }
 ```
-Altere o valor da constante que representa o tamanho do tabuleiro. Relate o que houve com o tabuleiro mostrado pelo programa e explique como a alteração dessa constante afetou o resto do programa.
+2) Altere o valor da constante que representa o tamanho do tabuleiro. Relate o que houve com o tabuleiro mostrado pelo programa e explique como a alteração dessa constante afetou o resto do programa.
+
+__Resposta: Ao aumentar o valor da constante que representa o tamanho do tabuleiro o tabuleiro aumenta, ao diminui-la o tabuleiro diminui. O tabuleiro é um quadrado onde cada lado é formado por um número X de símbolos onde X é a variável de tamanho. Alterar o valor da constante de tamanho altera o número de repetições dos loops de desenhar o tabuleiro de imprimir o tabuleiro e de preencher o tabuleiro com espaços vazios.__ 
 
 ## Atividade 02
 1. Altere sua implementação do programa Labirinto para apresentar o tabuleiro com as paredes internas (obstáculos), como mostrado nessa segunda parte da aula. Tente não copiar o código mostrado, mas fazer sem olhar o material da aula. Relate o que você fez de diferente em termos de implementação ou se a sua implementação ficou igual à mostrada na aula.
