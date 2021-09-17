@@ -73,7 +73,30 @@ __Resposta: Percorrendo a Matriz e utilizando uma função aleatória para deter
 ## Atividade 01
 1) Altere sua implementação do programa Labirinto para apresentar o tabuleiro com as posições de início e destino, como mostrado nesta parte da aula. Tente não copiar o código mostrado, mas fazer sem olhar o material da aula. Relate se você conseguiu fazer a implementação sem copiar, se você fez algo de diferente em termos de implementação ou se a sua implementação ficou igual à mostrada na aula.
 
-__Resposta: Utilizei o mesmo algoritmo mas mudei os parâmetros. A linha de início está em um intervalo de 1 a 4, a linha de destino está em um intervalo de 5 a 8. As colunas de ambos podem ir de 1 a 8. Modifiquei também os símbolos de início e destino.__  
+__Resposta: Utilizei o mesmo algoritmo mas mudei os parâmetros. A linha de início está em um intervalo de 1 a 4, a linha de destino está em um intervalo de 5 a 8. As colunas de ambos podem ir de 1 a 8. Modifiquei também os símbolos de início e destino.__ 
+```java
+        linhaInicio = gerarNumero(1, TAMANHO / 2 - 1);
+
+        colunaInicio = gerarNumero(1, TAMANHO-2);
+
+        tabuleiro[linhaInicio][colunaInicio] = '\u00A9';
+
+        int linhaDestino = gerarNumero(TAMANHO / 2, TAMANHO - 2);
+
+        int colunaDestino = gerarNumero(1, TAMANHO - 2);
+
+        tabuleiro[linhaDestino][colunaDestino] = '\u00D7';
+``` 
+
+```java
+    public static int gerarNumero(int minimo, int maximo) {
+
+        int valor = (int) Math.round(Math.random()  * (maximo - minimo));
+
+        return minimo + valor;
+
+  }
+``` 
 
 2) Execute várias vezes o programa Labirinto e relate se houve mudanças na posição dos pontos de início e destino do labirinto.
 
