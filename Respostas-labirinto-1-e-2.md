@@ -29,16 +29,36 @@ __Resposta: Ao aumentar o valor da constante que representa o tamanho do tabulei
 ## Atividade 02
 1) Altere sua implementação do programa Labirinto para apresentar o tabuleiro com as paredes internas (obstáculos), como mostrado nessa segunda parte da aula. Tente não copiar o código mostrado, mas fazer sem olhar o material da aula. Relate o que você fez de diferente em termos de implementação ou se a sua implementação ficou igual à mostrada na aula.
 
-__Resposta: Eu já tinha lido o código de gerar o labirinto e achei a solução muito boa. Mantive tudo igual porém criei um método para a criação do labirinto que recebe uma matriz de caracteres de argumento e retorna uma 
+__Resposta: Eu já tinha lido o código de gerar o labirinto e achei a solução muito boa. Mantive tudo igual porém criei um método para a criação do labirinto que recebe uma matriz de caracteres de argumento e retorna uma matriz de caractere. Para as paredes do labirinto utilizei um símbolo do unicode de um quadrado.
+
+```java
+public static char[][] CriarLabirinto(char[][] tabuleiro) {
+        
+        int i, j;
+        for (i = 1; i < TAMANHO - 1; i++) {
+
+            for (j = 1; j < TAMANHO - 1; j++) {
+
+                if (Math.random() > PROBABILIDADE) {
+
+                    tabuleiro[i][j] = '\u0001';
+
+                }
+            }
+        }
+        return tabuleiro;  
+    }
+``` 
 2) Execute várias vezes o programa Labirinto e relate se houve mudanças na posição e quantidade de obstáculos que formam as paredes internas do labirinto.
 
-__Resposta:
+__Resposta: A posição e quantidade de obstáculos muda__
+
 3) Teste o uso de outros caracteres para as constantes usadas no programa e indique se você encontrou valores mais adequados que os mostrados na aula (deixam o tabuleiro mais bonito, são mais simples de serem visualizados etc.).
 
-__Resposta:
+__Resposta:O uso do símbolo de quadrado do unicode mostrou-se muito bom para as paredes internas__
 4) Altere o valor da constante PROBABILIDADE e relate o que acontece quando aumentamos ou diminuímos o seu valor.
 
-__Resposta:
+__Resposta: Quando a constante PROBABILIDADE aumenta o número de obstáculos diminui e quando a constante PROBABILIDADE diminui o número de obstáculos aumenta. A probabilidade de inserir um obstáculo da matriz é sempre igual a 1 - PROBABILIDADE.__
 ## Autoavaliação
 1) Qual a estrutura de dados que se pode utilizar para representar o tabuleiro do jogo de labirinto?
 2) Como podemos preencher os obstáculos (paredes internas) no tabuleiro do jogo, de forma que toda vez que se jogue, um novo tabuleiro seja mostrado?
