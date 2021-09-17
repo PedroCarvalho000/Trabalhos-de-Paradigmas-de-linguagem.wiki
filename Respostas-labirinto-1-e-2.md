@@ -72,9 +72,20 @@ __Resposta: Percorrendo a Matriz e utilizando uma função aleatória para deter
 # Jogo do Labirinto 2
 ## Atividade 01
 1) Altere sua implementação do programa Labirinto para apresentar o tabuleiro com as posições de início e destino, como mostrado nesta parte da aula. Tente não copiar o código mostrado, mas fazer sem olhar o material da aula. Relate se você conseguiu fazer a implementação sem copiar, se você fez algo de diferente em termos de implementação ou se a sua implementação ficou igual à mostrada na aula.
+
+__Resposta: Utilizei o mesmo algoritmo mas mudei os parâmetros. A linha de início está em um intervalo de 1 a 4, a linha de destino está em um intervalo de 5 a 8. As colunas de ambos podem ir de 1 a 8. Modifiquei também os símbolos de início e destino.__  
+
 2) Execute várias vezes o programa Labirinto e relate se houve mudanças na posição dos pontos de início e destino do labirinto.
+
+__Resposta: A cada execução os pontos de início e destino mudam.__
+
 3) Teste o uso de outros caracteres para as constantes de INICIO e DESTINO usadas no programa e indique se você encontrou valores mais adequados (para deixar o tabuleiro mais bonito, mais simples de ser visualizado etc. que os mostrados na aula).
+
+__Resposta: Para o ponto de Inicio usei o símbolo de Copyright para representar o personagem que deseja sair do labirinto. 'C' significando 'Character'. Para o ponto de destino usei a marca de X do unicode.
+
 4) Altere a função "inicializarMatriz()" para posicionar o caractere de início na parte inferior à esquerda do tabuleiro, e para posicionar o caractere de destino na parte superior à direita do tabuleiro. Execute e confira se sua implementação está correta.
+
+__Resposta: A linha de início e a coluna de destino está em um intervalo de 5 a 8, a linha de destino e a coluna de início está em um intervalo de 1 a 4.__
 
 ## Atividade 02
 1) Altere sua implementação do programa Labirinto para ele procurar e mostrar um caminho válido, como mostrado nesta última parte da aula. Tente não copiar o código mostrado, mas fazer sem olhar o material da aula. Relate se você conseguiu fazer a implementação sem copiar, se você fez algo de diferente em termos de implementação ou se a sua implementação ficou igual à mostrada na aula.
