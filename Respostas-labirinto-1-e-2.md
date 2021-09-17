@@ -112,9 +112,20 @@ __Resposta: A linha de início e a coluna de destino está em um intervalo de 5 
 
 ## Atividade 02
 1) Altere sua implementação do programa Labirinto para ele procurar e mostrar um caminho válido, como mostrado nesta última parte da aula. Tente não copiar o código mostrado, mas fazer sem olhar o material da aula. Relate se você conseguiu fazer a implementação sem copiar, se você fez algo de diferente em termos de implementação ou se a sua implementação ficou igual à mostrada na aula.
+
+__Resposta: A solução dessa parte do código ficou igual pois não conseguiria responder adequadamente as próximas questões com as soluções diferentes que encontrei. Porém modifiquei os símbolos de beco sem saída pelo símbolo '_' pois forma um beco sem saída entre os quadrados__ 
+
 2) Execute várias vezes o programa Labirinto e relate se houve mudanças na posição dos pontos de início e destino e nos caminhos encontrados. Eles foram os menores caminhos possíveis dentro do tabuleiro? Sempre foi possível encontrar caminhos válidos?
+
+__Resposta: Nem sempre o caminho mais curto é tomado. Algumas vezes não foi possível encontrar o caminho. Quanto menor a constante de PROBABILIDADE mais difícil é encontrar um caminho.__
+
 3) Teste o uso de outros caracteres para as constantes de CAMINHO e SEM_SAIDA usadas no programa e indique se você encontrou valores mais adequados (para deixar o tabuleiro mais bonito, mais simples de ser visualizado etc.) que os mostrados na aula.
+
+__Resposta: Mudei apenas o símbolo de SEM_SAIDA para '_' pois entre os quadrados parece ser um beco sem saída.__
+
 4) Altere o tempo em "milissegundo"s do comando "Thread.sleep()" para mais e para menos. Relate o que acontece com essas mudanças, e qual seria o melhor valor para você poder acompanhar a execução do algoritmo de busca.
+
+__Resposta: Ao diminuir o valor a velocidade de impressões fica mais rápida. Ao aumentar o valor a velocidade fica mais lenta. O valor de 400 foi o mais adequado para mim pois consigo identificar o caminho sendo feito mesmo quando ele é curto.
 
 ## Autoavaliação
 1) Qual a ideia do uso da recursão utilizada na programação do programa Labirinto.
