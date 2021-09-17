@@ -125,8 +125,14 @@ __Resposta: Mudei apenas o símbolo de SEM_SAIDA para '_' pois entre os quadrado
 
 4) Altere o tempo em "milissegundo"s do comando "Thread.sleep()" para mais e para menos. Relate o que acontece com essas mudanças, e qual seria o melhor valor para você poder acompanhar a execução do algoritmo de busca.
 
-__Resposta: Ao diminuir o valor a velocidade de impressões fica mais rápida. Ao aumentar o valor a velocidade fica mais lenta. O valor de 400 foi o mais adequado para mim pois consigo identificar o caminho sendo feito mesmo quando ele é curto.
+__Resposta: Ao diminuir o valor a velocidade de impressões fica mais rápida. Ao aumentar o valor a velocidade fica mais lenta. O valor de 400 foi o mais adequado para mim pois consigo identificar o caminho sendo feito mesmo quando ele é curto.__
 
 ## Autoavaliação
 1) Qual a ideia do uso da recursão utilizada na programação do programa Labirinto.
+
+__Resposta: A ideia do uso da recursão é receber uma posição na matriz e tentar andar nas direções, encontrando uma direção valida, preenche o caminho com um ponto atualiza a posição e tenta andar novamente a partir desta nova direção. A recursão repete o processo de buscar caminho e marcar ele a partir da nova posição na matriz.__ 
+
 2) Na sua opinião, códigos que utilizam recursão são intuitivos? Você conseguiu entender facilmente o código recursivo do programa Labirinto?
+
+__Resposta: Eu diria que recursão é uma das partes mais complicadas da programação para começar a entender. Uma vez que você entende que uma função recursiva tem sempre uma condição de parada, basta entender como a parte recursiva da função funciona com o auxílio de papel e caneta. Uma vez que você entende o comportamento recursivo você sabe  que ele se repete até a condição de parada e o código foi desvendado. Mesmo durante que durante a recursão sejam utilizados 3 métodos por serem métodos simples foi bem fácil de entender o que estava acontecendo. Os comentários ajudaram bastante também.
+
